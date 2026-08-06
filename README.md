@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm CWing 👋
 
-<!--
-**GCWing/GCWing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+These days I'm mostly building [BitFun](https://github.com/GCWing/BitFun) — an
+AI agent with an MIT-licensed Rust core. It runs on macOS, Windows, Linux, and
+in the terminal.
 
-Here are some ideas to get you started:
+I'm especially interested in repo-scale search, long-running agent sessions,
+and turning useful agent work into small stateful apps instead of leaving
+everything buried in chat.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Also here:
+
+- [BitFun Cookbook](https://github.com/GCWing/BitFun-Cookbook) — examples and
+  practical recipes
+- [vibecoding-refactor-skill](https://github.com/GCWing/vibecoding-refactor-skill)
+  — a Skill for spotting and untangling common vibe-coding messes
